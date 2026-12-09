@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Rye';
+  src: url('./fonts/Rye-Regular.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Source Sans 3';
+  src: url('./fonts/SourceSans3-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-body: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Rye', serif;
+
+  --color-body-50: hsl(87, 77%, 95%);
+  --color-body-100: hsl(86, 80%, 90%);
+  --color-body-200: hsl(87, 80%, 80%);
+  --color-body-300: hsl(87, 80%, 70%);
+  --color-body-400: hsl(87, 80%, 60%);
+  --color-body-500: hsl(87, 80%, 50%);
+  --color-body-600: hsl(87, 80%, 40%);
+  --color-body-700: hsl(87, 80%, 30%);
+  --color-body-800: hsl(87, 80%, 20%);
+  --color-body-900: hsl(86, 80%, 10%);
+  --color-body-950: hsl(87, 77%, 5%);
+
+  --color-background-50: hsl(80, 84%, 95%);
+  --color-background-100: hsl(78, 84%, 90%);
+  --color-background-200: hsl(78, 82%, 80%);
+  --color-background-300: hsl(78, 83%, 70%);
+  --color-background-400: hsl(78, 83%, 60%);
+  --color-background-500: hsl(78, 83%, 50%);
+  --color-background-600: hsl(78, 83%, 40%);
+  --color-background-700: hsl(78, 83%, 30%);
+  --color-background-800: hsl(78, 82%, 20%);
+  --color-background-900: hsl(78, 84%, 10%);
+  --color-background-950: hsl(77, 84%, 5%);
+
+  --color-primary-50: hsl(84, 77%, 95%);
+  --color-primary-100: hsl(83, 80%, 90%);
+  --color-primary-200: hsl(84, 78%, 80%);
+  --color-primary-300: hsl(84, 79%, 70%);
+  --color-primary-400: hsl(84, 79%, 60%);
+  --color-primary-500: hsl(84, 79%, 50%);
+  --color-primary-600: hsl(84, 79%, 40%);
+  --color-primary-700: hsl(84, 79%, 30%);
+  --color-primary-800: hsl(84, 78%, 20%);
+  --color-primary-900: hsl(83, 80%, 10%);
+  --color-primary-950: hsl(84, 77%, 5%);
+
+  --color-secondary-50: hsl(216, 77%, 95%);
+  --color-secondary-100: hsl(215, 76%, 90%);
+  --color-secondary-200: hsl(216, 78%, 80%);
+  --color-secondary-300: hsl(216, 78%, 70%);
+  --color-secondary-400: hsl(216, 78%, 60%);
+  --color-secondary-500: hsl(216, 78%, 50%);
+  --color-secondary-600: hsl(216, 78%, 40%);
+  --color-secondary-700: hsl(216, 78%, 30%);
+  --color-secondary-800: hsl(216, 78%, 20%);
+  --color-secondary-900: hsl(215, 76%, 10%);
+  --color-secondary-950: hsl(216, 77%, 5%);
+
+  --color-accent-50: hsl(258, 77%, 95%);
+  --color-accent-100: hsl(255, 76%, 90%);
+  --color-accent-200: hsl(256, 78%, 80%);
+  --color-accent-300: hsl(256, 78%, 70%);
+  --color-accent-400: hsl(256, 78%, 60%);
+  --color-accent-500: hsl(256, 78%, 50%);
+  --color-accent-600: hsl(256, 78%, 40%);
+  --color-accent-700: hsl(256, 78%, 30%);
+  --color-accent-800: hsl(256, 78%, 20%);
+  --color-accent-900: hsl(255, 76%, 10%);
+  --color-accent-950: hsl(255, 77%, 5%);
+
+  --color-error-50: hsl(349, 89%, 95%);
+  --color-error-100: hsl(349, 89%, 90%);
+  --color-error-200: hsl(349, 89%, 80%);
+  --color-error-300: hsl(349, 89%, 70%);
+  --color-error-400: hsl(349, 89%, 60%);
+  --color-error-500: hsl(349, 89%, 50%);
+  --color-error-600: hsl(349, 89%, 40%);
+  --color-error-700: hsl(349, 89%, 30%);
+  --color-error-800: hsl(349, 89%, 20%);
+  --color-error-900: hsl(349, 89%, 10%);
+  --color-error-950: hsl(349, 89%, 5%);
+
+  --color-warning-50: hsl(43, 100%, 95%);
+  --color-warning-100: hsl(43, 100%, 90%);
+  --color-warning-200: hsl(43, 100%, 80%);
+  --color-warning-300: hsl(43, 100%, 70%);
+  --color-warning-400: hsl(43, 100%, 60%);
+  --color-warning-500: hsl(43, 100%, 50%);
+  --color-warning-600: hsl(43, 100%, 40%);
+  --color-warning-700: hsl(43, 100%, 30%);
+  --color-warning-800: hsl(43, 100%, 20%);
+  --color-warning-900: hsl(43, 100%, 10%);
+  --color-warning-950: hsl(43, 100%, 5%);
+
+  --color-success-50: hsl(88, 91%, 95%);
+  --color-success-100: hsl(88, 91%, 90%);
+  --color-success-200: hsl(88, 91%, 80%);
+  --color-success-300: hsl(88, 91%, 70%);
+  --color-success-400: hsl(88, 91%, 60%);
+  --color-success-500: hsl(88, 91%, 50%);
+  --color-success-600: hsl(88, 91%, 40%);
+  --color-success-700: hsl(88, 91%, 30%);
+  --color-success-800: hsl(88, 91%, 20%);
+  --color-success-900: hsl(88, 91%, 10%);
+  --color-success-950: hsl(88, 91%, 5%);
+}
