@@ -17,12 +17,88 @@
         }
         </style>
     </head>
-    <body>
+    <body class="p-6">
         <h1>Botones</h1>
-        <button type="button" class="bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 me-2 mb-2 text-primary-700 border-primary-500 hover:bg-primary-50 focus:ring-primary-300">Primary</button>
-        <button type="button" class="bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 me-2 mb-2 text-secondary-700 border-secondary-500 hover:bg-secondary-50 focus:ring-secondary-300">Secondary</button>
-        <button type="button" class="bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 me-2 mb-2 text-success-700 border-success-500 hover:bg-success-50 focus:ring-success-300">Success</button>
-        <button type="button" class="bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 me-2 mb-2 text-error-700 border-error-500 hover:bg-error-50 focus:ring-error-300">Error</button>
-        <button type="button" class="bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 me-2 mb-2 text-warning-700 border-warning-500 hover:bg-warning-50 focus:ring-warning-300">Warning</button>
+        <button type="button" class="bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 me-2 mb-2 text-primary-700 border-primary-500 hover:bg-primary-500 hover:text-body-950 focus:ring-primary-300">Primary</button>
+        <button type="button" class="bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 me-2 mb-2 text-secondary-700 border-secondary-500 hover:bg-secondary-500 hover:text-white focus:ring-secondary-300">Secondary</button>
+        <button type="button" class="bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 me-2 mb-2 text-success-700 border-success-500 hover:bg-success-500 hover:text-body-950 focus:ring-success-300">Success</button>
+        <button type="button" class="bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 me-2 mb-2 text-error-700 border-error-500 hover:bg-error-500 hover:text-white focus:ring-error-300">Error</button>
+        <button type="button" class="bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 me-2 mb-2 text-warning-700 border-warning-500 hover:bg-warning-500 hover:text-body-950 focus:ring-warning-300">Warning</button>
+
+        <h1 class="mt-8 mb-2">Notificaciones</h1>
+        <div class="flex items-center w-full max-w-sm p-4 mb-3 text-body-900 bg-white rounded-lg shadow-xs border border-background-200" role="alert">
+            <div class="inline-flex items-center justify-center shrink-0 w-7 h-7 rounded text-secondary-700 bg-secondary-100">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 11h2v5m-2 0h4m-2.592-8.5h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+            </div>
+            <div class="ms-3 text-sm font-normal">Hay una nueva actualización disponible.</div>
+            <button type="button" class="ms-auto flex items-center justify-center text-body-700 hover:text-body-950 bg-transparent hover:bg-background-100 focus:ring-4 focus:ring-background-300 rounded h-8 w-8 focus:outline-none" aria-label="Cerrar">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+            </button>
+        </div>
+        <div class="flex items-center w-full max-w-sm p-4 mb-3 text-body-900 bg-white rounded-lg shadow-xs border border-background-200" role="alert">
+            <div class="inline-flex items-center justify-center shrink-0 w-7 h-7 rounded text-success-700 bg-success-100">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 11.917 9.724 16.5 19 7.5"/></svg>
+            </div>
+            <div class="ms-3 text-sm font-normal">Producto añadido al carrito.</div>
+            <button type="button" class="ms-auto flex items-center justify-center text-body-700 hover:text-body-950 bg-transparent hover:bg-background-100 focus:ring-4 focus:ring-background-300 rounded h-8 w-8 focus:outline-none" aria-label="Cerrar">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+            </button>
+        </div>
+        <div class="flex items-center w-full max-w-sm p-4 mb-3 text-body-900 bg-white rounded-lg shadow-xs border border-background-200" role="alert">
+            <div class="inline-flex items-center justify-center shrink-0 w-7 h-7 rounded text-warning-700 bg-warning-100">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 13V8m0 8h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+            </div>
+            <div class="ms-3 text-sm font-normal">Tu contraseña es poco segura.</div>
+            <button type="button" class="ms-auto flex items-center justify-center text-body-700 hover:text-body-950 bg-transparent hover:bg-background-100 focus:ring-4 focus:ring-background-300 rounded h-8 w-8 focus:outline-none" aria-label="Cerrar">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+            </button>
+        </div>
+        <div class="flex items-center w-full max-w-sm p-4 mb-3 text-body-900 bg-white rounded-lg shadow-xs border border-background-200" role="alert">
+            <div class="inline-flex items-center justify-center shrink-0 w-7 h-7 rounded text-error-700 bg-error-100">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+            </div>
+            <div class="ms-3 text-sm font-normal">No se ha podido eliminar el producto.</div>
+            <button type="button" class="ms-auto flex items-center justify-center text-body-700 hover:text-body-950 bg-transparent hover:bg-background-100 focus:ring-4 focus:ring-background-300 rounded h-8 w-8 focus:outline-none" aria-label="Cerrar">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+            </button>
+        </div>
+
+        <h1 class="mt-8 mb-4">Insignias</h1>
+        <button type="button" class="relative p-3 me-4 mb-2 bg-white text-secondary-700 border border-secondary-500 hover:bg-secondary-500 hover:text-white focus:ring-4 focus:ring-secondary-300 focus:outline-none shadow-xs rounded-lg" aria-label="Mensajes sin leer">
+            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="m3.5 5.5 7.893 6.036a1 1 0 0 0 1.214 0L20.5 5.5M4 19h16a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1Z"/></svg>
+            <span class="absolute inline-flex items-center justify-center min-w-6 h-6 px-1 text-xs font-bold text-white bg-error-600 border-2 border-white rounded-full -top-2 -end-2">5</span>
+        </button>
+        <button type="button" class="relative p-3 me-4 mb-2 bg-white text-secondary-700 border border-secondary-500 hover:bg-secondary-500 hover:text-white focus:ring-4 focus:ring-secondary-300 focus:outline-none shadow-xs rounded-lg" aria-label="Mensajes sin leer">
+            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="m3.5 5.5 7.893 6.036a1 1 0 0 0 1.214 0L20.5 5.5M4 19h16a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1Z"/></svg>
+            <span class="absolute inline-flex items-center justify-center min-w-6 h-6 px-1 text-xs font-bold text-white bg-error-600 border-2 border-white rounded-full -top-2 -end-2">99+</span>
+        </button>
+        <div class="mt-2">
+            <span class="inline-block me-2 mb-2 border text-xs font-medium px-2.5 py-0.5 rounded-full text-secondary-700 bg-secondary-50 border-secondary-500">Nuevo</span>
+            <span class="inline-block me-2 mb-2 border text-xs font-medium px-2.5 py-0.5 rounded-full text-warning-700 bg-warning-50 border-warning-500">Oferta</span>
+            <span class="inline-block me-2 mb-2 border text-xs font-medium px-2.5 py-0.5 rounded-full text-success-700 bg-success-50 border-success-500">En stock</span>
+            <span class="inline-block me-2 mb-2 border text-xs font-medium px-2.5 py-0.5 rounded-full text-error-700 bg-error-50 border-error-500">Agotado</span>
+        </div>
+
+        <h1 class="mt-8 mb-2">NavBar</h1>
+        <nav class="bg-white w-full border-b border-background-200">
+            <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+                <a href="#" class="flex items-center space-x-3">
+                    <img src="/favicon.svg" class="h-7" alt="Logo">
+                    <span class="self-center text-xl text-body-950 font-semibold whitespace-nowrap">appdiw</span>
+                </a>
+                <button type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body-900 rounded-lg md:hidden hover:bg-background-100 focus:outline-none focus:ring-2 focus:ring-background-300" aria-controls="navbar-menu" aria-expanded="false" aria-label="Abrir menú">
+                    <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+                </button>
+                <div class="hidden w-full md:block md:w-auto" id="navbar-menu">
+                    <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-background-200 rounded-lg bg-background-50 md:flex-row md:space-x-8 md:mt-0 md:border-0 md:bg-white">
+                        <li><a href="#" class="block py-2 px-3 text-body-950 bg-primary-500 rounded md:bg-transparent md:text-primary-700 md:p-0" aria-current="page">Inicio</a></li>
+                        <li><a href="#" class="block py-2 px-3 text-body-900 rounded hover:bg-background-100 md:hover:bg-transparent md:hover:text-primary-700 md:p-0">Productos</a></li>
+                        <li><a href="#" class="block py-2 px-3 text-body-900 rounded hover:bg-background-100 md:hover:bg-transparent md:hover:text-primary-700 md:p-0">Sobre nosotros</a></li>
+                        <li><a href="#" class="block py-2 px-3 text-body-900 rounded hover:bg-background-100 md:hover:bg-transparent md:hover:text-primary-700 md:p-0">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
     </body>
 </html>

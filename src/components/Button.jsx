@@ -1,9 +1,9 @@
 const colors = {
-  primary: 'text-primary-700 border-primary-500 hover:bg-primary-50 focus:ring-primary-300',
-  secondary: 'text-secondary-700 border-secondary-500 hover:bg-secondary-50 focus:ring-secondary-300',
-  success: 'text-success-700 border-success-500 hover:bg-success-50 focus:ring-success-300',
-  error: 'text-error-700 border-error-500 hover:bg-error-50 focus:ring-error-300',
-  warning: 'text-warning-700 border-warning-500 hover:bg-warning-50 focus:ring-warning-300',
+  primary: 'text-primary-700 border-primary-500 hover:bg-primary-500 hover:text-body-950 focus:ring-primary-300',
+  secondary: 'text-secondary-700 border-secondary-500 hover:bg-secondary-500 hover:text-white focus:ring-secondary-300',
+  success: 'text-success-700 border-success-500 hover:bg-success-500 hover:text-body-950 focus:ring-success-300',
+  error: 'text-error-700 border-error-500 hover:bg-error-500 hover:text-white focus:ring-error-300',
+  warning: 'text-warning-700 border-warning-500 hover:bg-warning-500 hover:text-body-950 focus:ring-warning-300',
 }
 
 function Button({ color = 'primary', children, ...props }) {
