@@ -6,11 +6,11 @@ const colors = {
   warning: 'text-warning-700 border-warning-500 hover:bg-warning-500 hover:text-body-950 focus:ring-warning-300',
 }
 
-function Button({ color = 'primary', children, ...props }) {
+function Button({ color = 'primary', className = 'me-2 mb-2', children, ...props }) {
   return (
     <button
       type="button"
-      className={`bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 me-2 mb-2 ${colors[color]}`}
+      className={`bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg text-sm px-4 py-2.5 ${className} ${colors[color]}`}
       {...props}
     >
       {children}
