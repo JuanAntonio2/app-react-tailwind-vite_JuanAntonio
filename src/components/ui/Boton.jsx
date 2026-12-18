@@ -14,13 +14,13 @@ const tallas = {
     xl: "text-base px-6 py-3.5",
 };
 
-function MiBoton({ children = "Boton jsx", variant = "primary", size = "l" }) {
+function Boton({ children = "Boton jsx", variant = "primary", size = "l", onClick }) {
   return (
     <div>
-    <button type="button" className={`bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg me-2 mb-2 ${variantes[variant]} ${tallas[size]}`}>
+    <button type="button" className={`bg-white box-border border focus:ring-4 focus:outline-none shadow-xs font-medium leading-5 rounded-lg me-2 mb-2 ${variantes[variant]} ${tallas[size]}`} onClick={onClick}>
     {children}
     </button>
     </div>);
 }
 
-export default MiBoton;
+export default Boton;
